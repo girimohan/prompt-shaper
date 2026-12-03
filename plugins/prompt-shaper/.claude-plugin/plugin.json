@@ -1,0 +1,14 @@
+{
+  "name": "prompt-shaper",
+  "displayName": "Prompt Shaper",
+  "version": "0.1.0",
+  "description": "Rewrite rough prompts into a clear brief (goal, context, task, constraints, done-when), check a prompt for gaps, or shape-and-run in one step.",
+  "author": {
+    "name": "girimohan",
+    "url": "https://github.com/girimohan"
+  },
+  "homepage": "https://github.com/girimohan/prompt-shaper",
+  "repository": "https://github.com/girimohan/prompt-shaper",
+  "license": "MIT",
+  "keywords": ["prompting", "prompt-engineering", "productivity", "tokens", "vibe-coding"]
+}

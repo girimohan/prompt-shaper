@@ -1,0 +1,18 @@
+{
+  "name": "prompt-shaper",
+  "description": "Turn rough, vague prompts into structured briefs that coding agents can act on in one pass.",
+  "owner": {
+    "name": "girimohan",
+    "url": "https://github.com/girimohan"
+  },
+  "plugins": [
+    {
+      "name": "prompt-shaper",
+      "source": "./plugins/prompt-shaper",
+      "description": "Rewrite rough prompts into a clear brief (goal, context, task, constraints, done-when), check a prompt for gaps, or shape-and-run in one step.",
+      "version": "0.1.0",
+      "category": "productivity",
+      "tags": ["prompting", "productivity", "tokens", "vibe-coding"]
+    }
+  ]
+}
