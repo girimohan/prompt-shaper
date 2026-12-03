@@ -40,7 +40,13 @@ looked up are marked `(found)`; unconfirmed ones `(guess)`.
 
 ## Install
 
-Inside Claude Code:
+Inside Claude Code (2.1.275 or later), in one step:
+
+```
+/plugin install prompt-shaper --marketplace girimohan/prompt-shaper
+```
+
+Or in two steps on any version:
 
 ```
 /plugin marketplace add girimohan/prompt-shaper
@@ -116,6 +122,8 @@ rewrites, or add your team's own fields (ticket ID, reviewer) to the brief forma
 .claude-plugin/marketplace.json        # marketplace listing (this repo)
 plugins/prompt-shaper/
   .claude-plugin/plugin.json           # plugin manifest
+  README.md, LICENSE                   # directory listing text and license
+  assets/icon.png                      # listing icon
   skills/shape/SKILL.md                # /prompt-shaper:shape
   skills/go/SKILL.md                   # /prompt-shaper:go
   skills/check/SKILL.md                # /prompt-shaper:check
