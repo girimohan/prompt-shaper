@@ -123,7 +123,7 @@ rewrites, or add your team's own fields (ticket ID, reviewer) to the brief forma
 plugins/prompt-shaper/
   .claude-plugin/plugin.json           # plugin manifest
   README.md, LICENSE                   # directory listing text and license
-  assets/icon.png                      # listing icon
+  .claude-plugin/icon.png              # listing icon
   skills/shape/SKILL.md                # /prompt-shaper:shape
   skills/go/SKILL.md                   # /prompt-shaper:go
   skills/check/SKILL.md                # /prompt-shaper:check
